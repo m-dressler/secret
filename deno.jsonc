@@ -1,0 +1,13 @@
+{
+  "name": "@md/secret",
+  "version": "1.0.0",
+  "license": "ISC",
+  "exports": { ".": "./mod.ts", "./create": "./mod.ts" },
+  "publish": {
+    "exclude": [
+      ".github/",
+      ".gitignore",
+      "./**/*.test.ts"
+    ]
+  }
+}
